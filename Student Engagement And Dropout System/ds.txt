@@ -1,0 +1,7 @@
+MOS304
+
+Education Technology
+
+Student Engagement and Dropout Prediction System
+
+Analyze attendance, learning management system activity, assignment grades, and forum participation to identify at‑risk students four to six weeks before they disengage. Alert advisors for early intervention and measure improvement in retention rates each term.

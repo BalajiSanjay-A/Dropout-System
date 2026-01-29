@@ -1,0 +1,18 @@
+.nav-bar{
+    justify-content:center;
+    display:flex;
+    gap:12px;
+}
+.nav-bar li{
+    list-style-type:none;
+    text-decoration:none;
+}
+.nav-bar li a{    
+    text-decoration:none;
+    list-style-type:none;
+    color:black;
+}
+.logo-title{
+    display:flex;
+    flex-direction:column;
+}
